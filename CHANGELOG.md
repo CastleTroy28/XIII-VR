@@ -2,6 +2,10 @@
 
 The version is in `Install-XIII-VR.ps1`, `src/Plugin.cs` and `src/XIII.XRBootstrap.csproj`.
 
+## 0.1.258
+
+- **Empty hands are held thumb up, as on a gun.** A free hand lay flat at the controller, its palm down, the game's own hand at rest; a hand on a gun stands upright. An empty hand is now turned the same way about its length: the thumb up, the palm toward the other hand, as a real hand holds the controller. The hand still points where the controller points, and a fist punches upright. Punches, buttons, a grenade's pin and an enemy's gun are touched with the hand as it is drawn. Turn the back of the wrist toward you to read a watch, as on a real one. A hand holding something keeps its hold as before (a magazine, shells, a medkit, a key or lockpick, a knife, a grenade, a thing taken from the level). Config `[VR] FreeHandRollDegrees` (90 = the thumb up, the default; 0 = flat as before; config file only).
+
 ## 0.1.257
 
 - **The AK, the M16 and the crossbows a little larger.** They looked small. They are now drawn 10% larger than the game draws them against its own hand: the AK 94 cm long (was 85), the M16 1.09 m (was 99 cm), the harpoon gun 1.13 m, the tactical crossbow 1.01 m and the crossbow 98 cm. The hand holding them stays the size it was, its fist where it was on the grip, so it does not grow as you take one. The other guns are unchanged.
